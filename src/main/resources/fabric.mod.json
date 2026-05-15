@@ -1,31 +1,31 @@
 {
-	"schemaVersion": 1,
-	"id": "acornlib_test",
-	"version": "${version}",
-	"name": "AcornLib Test",
-	"description": "A test mod for learning how to use AcornLib!",
-	"authors": [
-		"AcoYT"
-	],
-	"license": "ARR",
-	"icon": "assets/acornlib_test/icon.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"net.acoyt.acornlib_test.impl.TestMod"
-		],
-		"fabric-datagen": [
-          "net.acoyt.acornlib_test.data.TestDatagen"
-		]
-	},
-	"mixins": [
-		"acornlib_test.mixins.json"
-	],
-	"depends": {
-		"fabricloader": ">=0.15.11",
-		"minecraft": "~1.21.11",
-		"java": ">=21",
-		"fabric-api": "*",
-		"acornlib": "*"
-	}
+    "schemaVersion": 1,
+    "id": "acornlib_test",
+    "version": "${version}",
+    "name": "AcornLib Test",
+    "description": "A test mod for learning how to use AcornLib!",
+    "authors": [
+        "AcoYT"
+    ],
+    "license": "ARR",
+    "icon": "assets/acornlib_test/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "net.acoyt.acornlib_test.impl.TestMod"
+        ],
+        "fabric-datagen": [
+            "net.acoyt.acornlib_test.data.TestDatagen"
+        ]
+    },
+    "mixins": [
+        "acornlib_test.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.15.11",
+        "minecraft": "~1.21.11",
+        "java": ">=21",
+        "fabric-api": "*",
+        "acornlib": "*"
+    }
 }
